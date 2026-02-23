@@ -19,7 +19,7 @@ void app_main(void)
         gpio_set_level(led_pin, 1);
         vTaskDelay(2000/portTICK_PERIOD_MS);
 
-        ESP_LOGI(onff , "Aai zhavin Sujal chi ");
+        ESP_LOGI(onff , "LED ON ");
 
         gpio_set_level(led_pin, 0);
         vTaskDelay(750/portTICK_PERIOD_MS);
